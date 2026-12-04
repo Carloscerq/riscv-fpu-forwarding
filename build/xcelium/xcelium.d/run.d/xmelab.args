@@ -1,0 +1,27 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+build/xcelium/xcelium.d/AMSD
+-timescale
+1ns/1ps
+-XMLIBDIRNAME
+build/xcelium/xcelium.d
+-ACCESS
++rwc
+-no_analogsolver
+-MESSAGES
+tb_riscv
+-dms_perf
+-XLMODE
+build/xcelium/xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+build/xcelium/xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+build/xcelium/xcelium.d/run.lnx8664.24.09.d/hdl.var
+-WORK
+worklib
+-IRUNHASTOP
+-HASXLMODE

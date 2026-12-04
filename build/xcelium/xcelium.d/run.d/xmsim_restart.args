@@ -1,0 +1,25 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-amsdlibdir
+build/xcelium/xcelium.d/AMSD
+-MESSAGES
++EMGRLOG
+build/xcelium/xrun.log
+-XLSTIME
+1793580625
+-XLKEEP
+-XLMODE
+build/xcelium/xcelium.d/run.lnx8664.24.09.d
+-RUNMODE
+-CDSLIB
+build/xcelium/xcelium.d/run.lnx8664.24.09.d/cds.lib
+-HDLVAR
+build/xcelium/xcelium.d/run.lnx8664.24.09.d/hdl.var
+-XLNAME
+xrun
+-XLVERSION
+"TOOL:	xrun(64)	24.09-s013"
+-XLNAME
+./build/xcelium/xcelium.d/run.lnx8664.24.09.d/cademics-cepedi_9826

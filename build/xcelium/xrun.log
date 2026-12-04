@@ -1,0 +1,125 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Nov 01, 2026 at 21:50:25 -03
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-nohistory
+	-xmlibdirname build/xcelium/xcelium.d
+	-top tb_riscv
+	rtl/adder.v
+	rtl/alu.v
+	rtl/control.v
+	rtl/dmem.v
+	rtl/extendImm.v
+	rtl/imem.v
+	rtl/mux2.v
+	rtl/mux4.v
+	rtl/pc.v
+	rtl/regfile.v
+	rtl/riscv.v
+	tb/tb_riscv.v
+	-access +rwc
+	-l build/xcelium/xrun.log
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_riscv
+	Building instance overlay tables: ..........
+    $readmemh("./rtl/imem.hex", mem);
+                                  |
+xmelab: *W,MEMODR (./rtl/imem.v,17|34): $readmem default memory order incompatible with IEEE1364.
+.......... Done
+	Generating native compiled code:
+		worklib.ALU:v <0x7d7f3802>
+			streams:   1, words:  1796
+		worklib.mux2:v <0x33d88626>
+			streams:   1, words:   194
+		worklib.extendImm:v <0x673f0e25>
+			streams:   2, words:  1389
+		worklib.control:v <0x4d1f733b>
+			streams:   2, words:  9760
+		worklib.mux4:v <0x4a3abaee>
+			streams:   1, words:   683
+		worklib.imem:v <0x6fc16a48>
+			streams:   2, words:   498
+		worklib.adder:v <0x649bddbe>
+			streams:   1, words:   136
+		worklib.pc:v <0x35021ecc>
+			streams:   2, words:   453
+		worklib.riscv:v <0x07db7d6b>
+			streams:   3, words:   607
+		worklib.tb_riscv:v <0x0746c221>
+			streams:   7, words: 22215
+		worklib.regfile:v <0x60cc5c04>
+			streams:   5, words:  2405
+		worklib.dmem:v <0x053fc1db>
+			streams:  11, words:  8753
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                15      12
+		Registers:              28      27
+		Scalar wires:            7       -
+		Vectored wires:         26       -
+		Always blocks:          10       9
+		Initial blocks:          3       3
+		Cont. assignments:      11      11
+		Pseudo assignments:      4       -
+		Process Clocks:          3       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_riscv:v
+Loading snapshot worklib.tb_riscv:v .................... Done
+xcelium> source /cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+
+=========================================================
+ Banco de registradores
+=========================================================
+  [ok]    x1 = 0x00000002
+  [ok]    x2 = 0x00000004
+  [ok]    x3 = 0x00000006
+  [ok]    x4 = 0x00000002
+  [ok]    x5 = 0x00000004
+  [ok]    x6 = 0x00000006
+  [ok]    x7 = 0x00000004
+  [ok]    x8 = 0x00000008
+  [ok]    x9 = 0x00000001
+  [ok]    x10 = 0xfffffff8
+  [ok]    x11 = 0xfffffffe
+  [ok]    x12 = 0x00000001
+  [ok]    x13 = 0x00000000
+  [ok]    x14 = 0x12345000
+  [ok]    x15 = 0x00000038
+  [ok]    x16 = 0x000000ff
+  [ok]    x17 = 0x000000f8
+  [ok]    x18 = 0x00000000
+  [ok]    x19 = 0x00000020
+  [ok]    x20 = 0x00000002
+  [ok]    x21 = 0xfffffffc
+  [ok]    x22 = 0x00000001
+  [ok]    x23 = 0x00000000
+  [ok]    x25 = 0x12345000
+  [ok]    x26 = 0x000000ff
+  [ok]    x27 = 0xfffffff8
+  [ok]    x28 = 0x00000001
+  [ok]    x29 = 0x00000001
+  [ok]    x30 = 0x00000001
+  [ok]    x31 = 0x00000001
+  [ok]    x24 = 0x000000b8
+
+=========================================================
+ Memoria de dados
+=========================================================
+  [ok]    mem[64] = 0x12345000
+  [ok]    mem[72] = 0x000000ff
+  [ok]    mem[80] = 0x000000f8
+  [ok]    mem[24] = 0x000000a8
+  [ok]    mem[28] = 0x000000b8
+
+>>> TODOS OS TESTES PASSARAM
+
+Simulation complete via $finish(1) at time 815 NS + 0
+./tb/tb_riscv.v:136       $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s013: Exiting on Nov 01, 2026 at 21:50:28 -03  (total: 00:00:03)

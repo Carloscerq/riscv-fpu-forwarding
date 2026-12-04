@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/ci-digital/RISC-V/rtl/adder.v
+/home/ci-digital/RISC-V/rtl/alu.v
+/home/ci-digital/RISC-V/rtl/control.v
+/home/ci-digital/RISC-V/rtl/dmem.v
+/home/ci-digital/RISC-V/rtl/extendImm.v
+/home/ci-digital/RISC-V/rtl/imem.v
+/home/ci-digital/RISC-V/rtl/mux2.v
+/home/ci-digital/RISC-V/rtl/mux4.v
+/home/ci-digital/RISC-V/rtl/pc.v
+/home/ci-digital/RISC-V/rtl/regfile.v
+/home/ci-digital/RISC-V/rtl/riscv.v
+/home/ci-digital/RISC-V/tb/tb_riscv.v

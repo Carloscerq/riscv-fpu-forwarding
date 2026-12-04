@@ -1,0 +1,12 @@
+1793578647 /home/ci-digital/RISC-V/rtl/adder.v
+1793578647 /home/ci-digital/RISC-V/rtl/alu.v
+1793578647 /home/ci-digital/RISC-V/rtl/control.v
+1793578647 /home/ci-digital/RISC-V/rtl/dmem.v
+1793578647 /home/ci-digital/RISC-V/rtl/extendImm.v
+1793578647 /home/ci-digital/RISC-V/rtl/imem.v
+1793578647 /home/ci-digital/RISC-V/rtl/mux2.v
+1793578647 /home/ci-digital/RISC-V/rtl/mux4.v
+1793578647 /home/ci-digital/RISC-V/rtl/pc.v
+1793578647 /home/ci-digital/RISC-V/rtl/regfile.v
+1793578647 /home/ci-digital/RISC-V/rtl/riscv.v
+1793578601 /home/ci-digital/RISC-V/tb/tb_riscv.v

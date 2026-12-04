@@ -1,0 +1,28 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-64bit
+-timescale
+1ns/1ps
+-nohistory
+-xmlibdirname
+build/xcelium/xcelium.d
+-top
+tb_riscv
+rtl/adder.v
+rtl/alu.v
+rtl/control.v
+rtl/dmem.v
+rtl/extendImm.v
+rtl/imem.v
+rtl/mux2.v
+rtl/mux4.v
+rtl/pc.v
+rtl/regfile.v
+rtl/riscv.v
+tb/tb_riscv.v
+-access
++rwc
+-l
+build/xcelium/xrun.log

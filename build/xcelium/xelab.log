@@ -1,0 +1,108 @@
+xrun(64): 24.09-s013: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s013: Started on Nov 01, 2026 at 21:50:25 -03
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-nohistory
+	-xmlibdirname build/xcelium/xcelium.d
+	-top tb_riscv
+	rtl/adder.v
+	rtl/alu.v
+	rtl/control.v
+	rtl/dmem.v
+	rtl/extendImm.v
+	rtl/imem.v
+	rtl/mux2.v
+	rtl/mux4.v
+	rtl/pc.v
+	rtl/regfile.v
+	rtl/riscv.v
+	tb/tb_riscv.v
+	-elaborate
+	-l build/xcelium/xelab.log
+file: rtl/adder.v
+	module worklib.adder:v
+		errors: 0, warnings: 0
+file: rtl/alu.v
+	module worklib.ALU:v
+		errors: 0, warnings: 0
+file: rtl/control.v
+	module worklib.control:v
+		errors: 0, warnings: 0
+file: rtl/dmem.v
+	module worklib.dmem:v
+		errors: 0, warnings: 0
+file: rtl/extendImm.v
+	module worklib.extendImm:v
+		errors: 0, warnings: 0
+file: rtl/imem.v
+	module worklib.imem:v
+		errors: 0, warnings: 0
+file: rtl/mux2.v
+	module worklib.mux2:v
+		errors: 0, warnings: 0
+file: rtl/mux4.v
+	module worklib.mux4:v
+		errors: 0, warnings: 0
+file: rtl/pc.v
+	module worklib.pc:v
+		errors: 0, warnings: 0
+file: rtl/regfile.v
+	module worklib.regfile:v
+		errors: 0, warnings: 0
+file: rtl/riscv.v
+	module worklib.riscv:v
+		errors: 0, warnings: 0
+file: tb/tb_riscv.v
+	module worklib.tb_riscv:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_riscv
+	Building instance overlay tables: ..........
+    $readmemh("./rtl/imem.hex", mem);
+                                  |
+xmelab: *W,MEMODR (./rtl/imem.v,17|34): $readmem default memory order incompatible with IEEE1364.
+.......... Done
+	Generating native compiled code:
+		worklib.ALU:v <0x2356d362>
+			streams:   1, words:  1760
+		worklib.mux2:v <0x659ae111>
+			streams:   1, words:   194
+		worklib.extendImm:v <0x5e82b404>
+			streams:   2, words:  1352
+		worklib.control:v <0x61b8736f>
+			streams:   2, words:  7872
+		worklib.mux4:v <0x4693e0c4>
+			streams:   1, words:   535
+		worklib.imem:v <0x63dd30f0>
+			streams:   2, words:   491
+		worklib.adder:v <0x51900d2b>
+			streams:   1, words:   136
+		worklib.pc:v <0x6b2bf5ac>
+			streams:   2, words:   416
+		worklib.riscv:v <0x34ab3386>
+			streams:   3, words:   607
+		worklib.tb_riscv:v <0x09e7f3a7>
+			streams:   6, words: 16623
+		worklib.regfile:v <0x2f44d47b>
+			streams:   5, words:  2146
+		worklib.dmem:v <0x00804d06>
+			streams:  11, words:  8139
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                15      12
+		Registers:              28      27
+		Scalar wires:            7       -
+		Vectored wires:         26       -
+		Always blocks:          10       9
+		Initial blocks:          3       3
+		Cont. assignments:      11      11
+		Pseudo assignments:      3       -
+		Process Clocks:          3       1
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_riscv:v
+TOOL:	xrun(64)	24.09-s013: Exiting on Nov 01, 2026 at 21:50:25 -03  (total: 00:00:00)
